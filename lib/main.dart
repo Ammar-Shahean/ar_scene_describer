@@ -95,7 +95,7 @@ class CameraARScreen extends StatefulWidget {
 
 class _CameraARScreenState extends State<CameraARScreen> {
   // ضع مفتاح Gemini API الخاص بك هنا
-  static const String apiKey = 'AQ.Ab8RN6JZ7QgYgHHVV-2WvW0pvksMRYUbGfBmWJ6YhjEEHCaWPQ';
+  static const String apiKey = 'AIzaSyC72F9I8KH6-uDKxBukVGXceHC8Rg4zKQA';
 
   CameraController? _controller;
   bool _isAnalyzing = false;
